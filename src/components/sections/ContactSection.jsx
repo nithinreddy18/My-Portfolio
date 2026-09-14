@@ -40,9 +40,9 @@ export default function ContactSection() {
     setIsSubmitting(true);
     setSubmitStatus(null);
 
-    const serviceID = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || "YOUR_SERVICE_ID";
-    const templateID = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || "YOUR_TEMPLATE_ID";
-    const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || "YOUR_PUBLIC_KEY";
+    const serviceID = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || "service_2qn224l";
+    const templateID = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || "template_y1c7uep";
+    const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || "zd-HdxuWv24ExzcRh";
 
     emailjs.sendForm(serviceID, templateID, formRef.current, publicKey)
       .then((result) => {
