@@ -6,16 +6,16 @@ import { Briefcase, GraduationCap, Calendar } from "lucide-react";
 export default function ExperienceSection() {
   const experiences = [
     {
-      role: "Software Engineer / Data pipelines",
+      role: "Software Engineer / AI Engineer Intern",
       company: "Siemens",
       period: "Past",
-      description: "Enterprise software development optimizing large-scale data pipelines and deploying robust systems."
+      description: "Developed C# Modules and Architected RAG Pipelines and transformer-based models to automate internal knowledge retrieval, improving information access speed by 31% for engineering teams."
     },
     {
-      role: "Software Engineer",
+      role: "Data Engineer Intern",
       company: "Increff",
       period: "Past",
-      description: "Developed and optimized enterprise-scale software solutions and production-grade RAG systems."
+      description: "Designed and optimized ETL pipelines using Python and SQL for large-scale business datasets."
     }
   ];
 
@@ -38,10 +38,10 @@ export default function ExperienceSection() {
     <section id="experience" className="py-24 relative z-10 bg-transparent">
       <div className="container mx-auto px-6 md:px-12">
         <div className="flex flex-col md:flex-row gap-12 lg:gap-24">
-          
+
           {/* Experience Column */}
           <div className="w-full md:w-1/2">
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
@@ -52,7 +52,7 @@ export default function ExperienceSection() {
               </div>
               <h2 className="text-3xl font-heading font-bold text-slate-900">Experience</h2>
             </motion.div>
-            
+
             <div className="relative border-l-2 border-slate-200 ml-6 pl-8 flex flex-col gap-10">
               {experiences.map((exp, idx) => (
                 <motion.div
@@ -65,7 +65,7 @@ export default function ExperienceSection() {
                 >
                   {/* Timeline dot */}
                   <div className="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-white border-4 border-slate-300 group-hover:border-primary transition-colors duration-300"></div>
-                  
+
                   <div className="flex flex-col gap-2 p-5 rounded-2xl border border-slate-100 bg-slate-50 hover:bg-white hover:shadow-md transition-all duration-300">
                     <span className="flex items-center gap-2 text-xs font-bold text-primary uppercase tracking-wider">
                       <Calendar size={14} /> {exp.period}
@@ -81,7 +81,7 @@ export default function ExperienceSection() {
 
           {/* Education Column */}
           <div className="w-full md:w-1/2">
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, x: 20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
@@ -92,7 +92,7 @@ export default function ExperienceSection() {
               </div>
               <h2 className="text-3xl font-heading font-bold text-slate-900">Education</h2>
             </motion.div>
-            
+
             <div className="relative border-l-2 border-slate-200 ml-6 pl-8 flex flex-col gap-10">
               {education.map((edu, idx) => (
                 <motion.div
@@ -105,7 +105,7 @@ export default function ExperienceSection() {
                 >
                   {/* Timeline dot */}
                   <div className="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-white border-4 border-slate-300 group-hover:border-accent transition-colors duration-300"></div>
-                  
+
                   <div className="flex flex-col gap-2 p-5 rounded-2xl border border-slate-100 bg-slate-50 hover:bg-white hover:shadow-md transition-all duration-300">
                     <span className="flex items-center gap-2 text-xs font-bold text-accent uppercase tracking-wider">
                       <Calendar size={14} /> {edu.period}
@@ -122,7 +122,7 @@ export default function ExperienceSection() {
               ))}
             </div>
           </div>
-          
+
         </div>
       </div>
     </section>
