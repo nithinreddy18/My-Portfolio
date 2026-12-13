@@ -6,6 +6,16 @@ import { Briefcase, GraduationCap, Calendar } from "lucide-react";
 export default function ExperienceSection() {
   const experiences = [
     {
+      role: "AI Developer / Hiwi",
+      company: "Goethe University (CVAI Lab), Frankfurt, Germany",
+      period: "Nov 2026 – Present",
+      highlights: [
+        "Architected core Python and PyTorch modules for Net2Brain to map deep neural network representations to brain activity, reducing setup overhead by 20%.",
+        "Integrated 3 vision and AI models into automated feature-extraction and benchmarking pipelines.",
+        "Partnered with neuroscience researchers to enforce modular engineering and testing standards, boosting reproducibility."
+      ]
+    },
+    {
       role: "Software Engineer / AI Engineer Intern",
       company: "Siemens",
       period: "Past",
@@ -72,7 +82,19 @@ export default function ExperienceSection() {
                     </span>
                     <h3 className="text-xl font-bold text-slate-900">{exp.role}</h3>
                     <h4 className="text-lg font-bold text-slate-600">{exp.company}</h4>
-                    <p className="text-slate-500 mt-2 text-sm leading-relaxed font-medium">{exp.description}</p>
+                    {exp.description && (
+                      <p className="text-slate-500 mt-2 text-sm leading-relaxed font-medium">{exp.description}</p>
+                    )}
+                    {exp.highlights && (
+                      <ul className="mt-2 space-y-2 text-slate-500 text-sm leading-relaxed font-medium">
+                        {exp.highlights.map((item, hIdx) => (
+                          <li key={hIdx} className="flex items-start gap-2.5">
+                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
+                            <span>{item}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                   </div>
                 </motion.div>
               ))}
