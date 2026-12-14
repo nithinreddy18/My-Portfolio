@@ -75,8 +75,8 @@ export default function HeroSection() {
           <motion.a
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            href="/resume.pdf"
-            download="Nithin_Reddy_Malluri_CV.pdf"
+            href="/Nithin_reddy_Malluri-Resume-Software_engineer.pdf"
+            download="Nithin_reddy_Malluri-Resume-Software_engineer.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center justify-center gap-2 bg-white px-8 py-4 rounded-full font-semibold text-slate-700 hover:text-slate-900 shadow-md border border-slate-200 hover:border-slate-300 transition-colors duration-300"
