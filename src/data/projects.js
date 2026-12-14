@@ -1,5 +1,15 @@
 export const projectsData = [
   {
+    id: "mindsync-forensic-workstation",
+    title: "MindSync AI Forensic Composite & Biometric Evidence Workstation",
+    shortDescription: "End-to-end computer vision and generative AI pipeline converting structured 9-attribute facial schemas into 1024×1024 composites via SDXL Lightning, LoRA, MediaPipe, and Real-ESRGAN 4K upscaling.",
+    description: "Built an end-to-end computer vision and generative AI pipeline in Python, PyTorch, FastAPI, and Docker, converting structured 9-attribute facial schemas into 1024×1024 composites via SDXL Lightning and LoRA. Engineered pixel-accurate image refinement combining MediaPipe 468-landmark feathered masking, OpenCV geometry remapping, and tiled PyTorch Real-ESRGAN 4K upscaling to preserve unmasked regions without visual artefacts.",
+    techStack: ["Python", "PyTorch", "OpenCV", "MediaPipe", "Hugging Face Diffusers", "Real-ESRGAN", "FastAPI", "Docker"],
+    githubUrl: "https://github.com/nithinreddy18/MindSync---AI-Forensic-Composite-Biometric-Evidence-Workstation",
+    repoName: "nithinreddy18/MindSync---AI-Forensic-Composite-Biometric-Evidence-Workstation",
+    imageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1000&auto=format&fit=crop"
+  },
+  {
     id: "scalable-rag-system",
     title: "Scalable Retrieval & Generation System",
     shortDescription: "Production-grade RAG pipeline using FastAPI and Docker to automate complex knowledge retrieval from heterogeneous industrial data formats.",
